@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: >-
+  Dementia Classification on OASIS-1 with MobileNetV3-Small and CBAM
+message: >-
+  If you use this software, please cite both the software and the paper it accompanies.
+type: software
+authors:
+  - given-names: Afilia
+    family-names: Rahmadani
+    affiliation: Universitas Sebelas Maret
+  - given-names: Herdito Ibnu
+    family-names: Dewangkoro
+    affiliation: Universitas Sebelas Maret
+  - given-names: Esti
+    family-names: Suryani
+    affiliation: Universitas Sebelas Maret
+license: MIT
+version: 1.0.0
+date-released: "2026-12-09"
+preferred-citation:
+  type: article
+  title: >-
+    Dementia Classification Based on MRI Images Using MobileNetV3-Small and
+    Convolutional Block Attention Module (CBAM)
+  authors:
+    - given-names: Afilia
+      family-names: Rahmadani
+    - given-names: Herdito Ibnu
+      family-names: Dewangkoro
+    - given-names: Esti
+      family-names: Suryani
+  journal: International Journal of Advances in Data and Information Systems
+  year: 2026
+  volume: 7
+  issue: 1
